@@ -15,7 +15,7 @@ This is a page containing things that we might want to add. We can then cherry-p
 I'd like to add some stuff to the turtles from _CC:Tweaked_:
 
 - [x] ~~See if we can simulate the player interacting with a block~~ (see #8).
-- [ ] Add an automatic AA that can scan for blocks and/or mobs around the turtle.
+- [ ] Add an automatic AA that can scan for blocks and/or mobs around the turtle (see #27).
 - [ ] Query information about a mob, such as the player, so we can follow them.
 - [ ] Can we make it so turtles can move blocks like pistons.
 
