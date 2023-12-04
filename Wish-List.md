@@ -2,7 +2,7 @@ This is a page containing things that we might want to add. We can then cherry-p
 
 # Botania Replacement
 
-- [ ] Add a necklace like the Crimson pendant (see #15)
+- [x] Add a necklace like the Crimson pendant (see #15)
 
 # Blocks
 
