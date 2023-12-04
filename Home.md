@@ -13,5 +13,6 @@ The following pages describe the features of this mod:
 - Add the [Player Peripheral](/wiki/Player Peripheral) to your [CC:Tweaked](https://tweaked.cc/)
   turtles so they can act like players.
 
-Also mine [Titanium Ore](/wiki/Titanium-Ore) to get [Titanium Ingots](/wiki/Titanium-Ingot) for use
-in crafting recipes along with [Fiber Glass](/wiki/Fiber-Glass) and [Light Bulbs](/wiki/Light-Bulb).
+Also mine [Tungsten Ore](/wiki/Tungsten-Ore) to get [Tungsten Ingots](/wiki/Tungsten-Ingot) for use
+in crafting recipes along with [Fiber Glass](/wiki/Fiber-Glass), [PCBs](/wiki/PCB), and
+[Light Bulbs](/wiki/Light-Bulb).
