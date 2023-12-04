@@ -51,6 +51,8 @@ tell if the Insolator is processing.
 [Light Bulb]: /wiki/Light-Bulb
 [Tungsten Ingot]: /wiki/Tungsten-Ingot
 [Copper Ingot]: https://minecraft.wiki/w/Copper_Ingot
+[PCB]: /wiki/PCB
+[Stone Slab]: https://minecraft.wiki/w/Stone_Slab
 [net.banutama.utamacraft.block.custom.InsolatorBlock]: https://git.blakerain.com/bans-minecraft/utamacraft/src/branch/main/src/main/java/net/banutama/utamacraft/block/custom/InsolatorBlock.java
 [net.banutama.utamacraft.block.entity.InsolatorBlockEntity]: https://git.blakerain.com/bans-minecraft/utamacraft/src/branch/main/src/main/java/net/banutama/utamacraft/block/entity/InsolatorBlockEntity.java
 [insolator.json]: https://git.blakerain.com/bans-minecraft/utamacraft/src/branch/main/src/main/resources/data/utamacraft/recipes/insolator.json
