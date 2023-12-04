@@ -2,7 +2,7 @@ This is a page containing things that we might want to add. We can then cherry-p
 
 # Botania Replacement
 
-- [x] Add a necklace like the Crimson pendant (see #15)
+- [x] ~~Add a necklace that protects against fire damage~~ (see #15).
 
 # Blocks
 
@@ -23,4 +23,4 @@ I'd like to add some stuff to the turtles from _CC:Tweaked_:
 
 The _Thermal Series_ is a large set of very powerful mods, but they're currently stuck at Minecraft 1.19 (we'd really like to move to 1.20). The series is not hugely used in our world, so we might want to take some of the things that we liked from _Thermal_ and consider them as inspiration for our own mod.
 
-- [x] The _Insolator_, which can be used to slowly duplicate a plant, is quite useful. (see #16)
+- [x] ~~The _Insolator_, which can be used to slowly duplicate a plant, is quite useful~~ (see #16).
