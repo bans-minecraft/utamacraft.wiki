@@ -1,1 +1,1 @@
-![Insolator](/wiki/media/insolator-in-situ.png)
+![Insolator](media/insolator-in-situ.png)
