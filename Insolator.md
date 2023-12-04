@@ -1,5 +1,5 @@
 The Insolator block is a machine that takes water and energy to duplicate plant matter. The
-Insolator needs to be given a source of energy (FE) along with sufficient water for processing.
+Insolator needs to be given a source of energy (FE) along with sufficient fluid (typically water).
 
 # Crafting
 
@@ -23,12 +23,15 @@ the block to start the Insolator process.
 
 <img src="media/insolator-interface.png">
 
-The energy required to process a single plant is 16,000 FE. This is spread over a 500 tick process
-(approximately 25 seconds). The Insolator is capable of storing 60,000 FE in it's internal battery.
+The energy required to process a single plant is 32 FE per tick. The number of ticks required to
+process a plant depends on the recipe. For example, processing a [minecraft:azalea_leaves] takes
+500 ticks (approximately 25 seconds) and therefore uses 16,000 FE in total. The Insolator is capable
+of storing 60,000 FE in it's internal battery.
 
-The water required for processing a single plant is recipe dependant (see the [#recipes] section
-below). For example, to process a [minecraft:azalea_leaves] would require 500 mB (half a bucket).
-The Insolator can store 64,000 mB of water (64 buckets) in it's internal fluid tank.
+The water required for processing a single plant is also recipe dependant. For example, to process
+a [minecraft:azalea_leaves] would require 500 mB (half a bucket). The amount of water required does
+not depend on the number of ticks required to process the plant. The Insolator can store 64,000 mB
+of water (64 buckets) in it's internal fluid tank.
 
 When the Insolator starts processing, the light on the front of the block turns green, the block
 starts to emit a light level of 15, and a humming sound can be heard coming from the block.
@@ -39,80 +42,80 @@ the internal battery or fluid tank are discarded.
 # Recipes
 
 The Insolator will not duplicate arbitrary items: recipes are defined for each supported operation.
-For each recipe, the required fluid, and the amount for the full duplication is given. In addition,
-the number of ticks required and corresponding total energy used (at a rate of 32 FE per tick).
-Finally the total time required is also given.
+For each recipe, the required fluid, and the amount required for the full duplication is given. In
+addition, the number of ticks required and corresponding total energy used (at a rate of 32 FE per
+tick). Finally the total time required is also given.
 
-| Item                                | Water Required (mB) | Energy Required (FE) | Ticks | Total Time (seconds) |
-| ----------------------------------- | ------------------: | -------------------: | ----: | -------------------: |
-| [minecraft:acacia_leaves]           |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:acacia_sapling]          |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:allium]                  |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:azalea]                  |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:azalea_leaves]           |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:azure_bluet]             |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:bamboo]                  |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:beetroot_seeds]          |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:big_dripleaf]            |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:birch_leaves]            |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:birch_sapling]           |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:blue_orchid]             |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:brown_mushroom]          |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:cactus]                  |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:chorus_flower]           |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:cornflower]              |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:crimson_fungus]          |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:crimson_roots]           |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:dandelion]               |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:dark_oak_leaves]         |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:dark_oak_sapling]        |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:fern]                    |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:flowering_azalea]        |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:flowering_azalea_leaves] |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:glow_lichen]             |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:grass]                   |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:hanging_roots]           |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:jungle_leaves]           |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:jungle_sapling]          |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:large_fern]              |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:lilac]                   |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:lily_of_the_valley]      |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:kelp]                    |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:mangrove_leaves]         |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:melon]                   |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:moss_block]              |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:moss_carpet]             |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:nether_sprouts]          |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:nether_wart]             |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:oak_leaves]              |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:oak_sapling]             |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:orange_tulip]            |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:oxeye_daisy]             |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:peony]                   |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:pink_tulip]              |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:poppy]                   |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:potato]                  |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:pumpkin]                 |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:red_mushroom]            |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:red_tulip]               |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:rose_bush]               |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:sea_pickle]              |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:seagrass]                |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:small_dripleaf]          |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:spore_blossom]           |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:spruce_leaves]           |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:spruce_sapling]          |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:sugar_cane]              |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:sunflower]               |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:tall_grass]              |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:twisting_vines]          |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:vine]                    |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:warped_fungus]           |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:warped_roots]            |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:weeping_vines]           |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:wheat_seeds]             |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:white_tulip]             |                 500 |               16,000 |   500 |                   25 |
-| [minecraft:wither_rose]             |                 500 |               16,000 |   500 |                   25 |
+| Item                                | Fluid | Fluid (mB) | Energy (FE) | Ticks | Time (s) |
+| ----------------------------------- | ----- | ---------: | ----------: | ----: | -------: |
+| [minecraft:acacia_leaves]           | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:acacia_sapling]          | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:allium]                  | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:azalea]                  | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:azalea_leaves]           | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:azure_bluet]             | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:bamboo]                  | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:beetroot_seeds]          | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:big_dripleaf]            | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:birch_leaves]            | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:birch_sapling]           | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:blue_orchid]             | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:brown_mushroom]          | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:cactus]                  | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:chorus_flower]           | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:cornflower]              | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:crimson_fungus]          | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:crimson_roots]           | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:dandelion]               | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:dark_oak_leaves]         | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:dark_oak_sapling]        | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:fern]                    | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:flowering_azalea]        | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:flowering_azalea_leaves] | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:glow_lichen]             | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:grass]                   | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:hanging_roots]           | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:jungle_leaves]           | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:jungle_sapling]          | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:large_fern]              | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:lilac]                   | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:lily_of_the_valley]      | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:kelp]                    | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:mangrove_leaves]         | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:melon]                   | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:moss_block]              | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:moss_carpet]             | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:nether_sprouts]          | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:nether_wart]             | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:oak_leaves]              | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:oak_sapling]             | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:orange_tulip]            | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:oxeye_daisy]             | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:peony]                   | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:pink_tulip]              | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:poppy]                   | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:potato]                  | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:pumpkin]                 | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:red_mushroom]            | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:red_tulip]               | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:rose_bush]               | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:sea_pickle]              | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:seagrass]                | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:small_dripleaf]          | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:spore_blossom]           | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:spruce_leaves]           | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:spruce_sapling]          | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:sugar_cane]              | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:sunflower]               | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:tall_grass]              | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:twisting_vines]          | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:vine]                    | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:warped_fungus]           | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:warped_roots]            | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:weeping_vines]           | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:wheat_seeds]             | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:white_tulip]             | Water |        500 |      16,000 |   500 |       25 |
+| [minecraft:wither_rose]             | Water |        500 |      16,000 |   500 |       25 |
 
 ## Adding Insolator Recipes
 
