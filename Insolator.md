@@ -14,13 +14,13 @@ When broken with a pickaxe, the Insolator will drop all its inventory.
 The ID of this block is `utamacraft:insolator`. There is an NBT tag `active` that can be used to
 tell if the Insolator is processing.
 
-| Property    | Value                                                   |
-| ----------- | ------------------------------------------------------- |
-| Material    | `METAL`                                                 |
-| Occlusion   | No                                                      |
-| Tool        | Pickaxe                                                 |
-| Light Level | 0 or 15 when active                                     |
-| Block Class | [`net.banutama.utamacraft.block.custom.InsolatorBlock`] |
+| Property    | Value                                                 |
+| ----------- | ----------------------------------------------------- |
+| Material    | `METAL`                                               |
+| Occlusion   | No                                                    |
+| Tool        | Pickaxe                                               |
+| Light Level | 0 or 15 when active                                   |
+| Block Class | [net.banutama.utamacraft.block.custom.InsolatorBlock] |
 
 <img src="media/insolator-in-situ.png">
 
