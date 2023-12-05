@@ -3,7 +3,7 @@
 You will want to fork [this repository](https://git.blakerain.com/bans-minecraft/utamacraft) into your own account, then then clone that onto your local machine:
 
 ```
-glt clone https://git.blakerain.com/<your-username>/utamacraft
+git clone https://git.blakerain.com/<your-username>/utamacraft
 ```
 
 # Installation of a JDK
