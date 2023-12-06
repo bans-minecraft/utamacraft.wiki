@@ -6,7 +6,7 @@ This is a page containing things that we might want to add. We can then cherry-p
 
 # Blocks
 
-- [ ] Add a block, like _Ethereal Glass_, that allows players _and_ the turtles from _CC:Tweaked_ to pass through the block. This could be useful for isolating areas where we want bots and players to be able to pass, but not mobs. For example, the entrance to the automated strip mines. The [strip miner] could be programmed to ignore such as form of glass.
+- ~~Add a block, like _Ethereal Glass_, that allows players _and_ the turtles from _CC:Tweaked_ to pass through the block. This could be useful for isolating areas where we want bots and players to be able to pass, but not mobs. For example, the entrance to the automated strip mines. The [strip miner] could be programmed to ignore such as form of glass.~~ Unfortunately the turtles are block entities that don't move and collide like entities.
 
 [strip miner]: https://git.blakerain.com/bans-minecraft/bans-automata/src/branch/main/automata/strip-miner.lua
 
