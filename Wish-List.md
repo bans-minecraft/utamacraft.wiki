@@ -18,6 +18,7 @@ I'd like to add some stuff to the turtles from _CC:Tweaked_:
 - [ ] Add an automatic AA that can scan for blocks and/or mobs around the turtle (see #27).
 - [ ] Query information about a mob, such as the player, so we can follow them.
 - [ ] Can we make it so turtles can move blocks like pistons.
+- [ ] Add a facility for turtles to be able to teleport to specific blocks. This can be a peripheral that is then bound to one or more target blocks, where a target block is a special block, no doubt hard to obtain. Once bound to a number of blocks, the peripheral can be added to a turtle, and the turtle will then be able to teleport to a side of one of the target blocks.
 
 # Thermal Alternative
 
