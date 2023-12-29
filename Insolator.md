@@ -237,6 +237,7 @@ tell if the Insolator is processing.
 [minecraft:warped_fungus]: https://minecraft.wiki/w/warped_fungus
 [minecraft:warped_roots]: https://minecraft.wiki/w/warped_roots
 [minecraft:weeping_vines]: https://minecraft.wiki/w/weeping_vines
+[minecraft:wheat]: https://minecraft.wiki/w/wheat
 [minecraft:wheat_seeds]: https://minecraft.wiki/w/wheat_seeds
 [minecraft:white_tulip]: https://minecraft.wiki/w/white_tulip
 [minecraft:wither_rose]: https://minecraft.wiki/w/wither_rose
