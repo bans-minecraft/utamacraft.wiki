@@ -12,6 +12,8 @@ The following pages describe the features of this mod:
   equivalent to block mobs.
 - Add the [Player Peripheral](/wiki/Player-Peripheral) to your [CC:Tweaked](https://tweaked.cc/)
   turtles so they can act like players.
+- Use the [Awareness Block](/wiki/Awareness-Block) with [CC:Tweaked](https://tweaked.cc/)
+  turtles and computers to scan all the blocks in a given radius.
 
 Also mine [Tungsten Ore](/wiki/Tungsten-Ore) to get [Tungsten Ingots](/wiki/Tungsten-Ingot) for use
 in crafting recipes along with [Fiber Glass](/wiki/Fiber-Glass), [PCBs](/wiki/PCB), and
