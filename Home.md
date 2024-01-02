@@ -10,7 +10,7 @@ The following pages describe the features of this mod:
 - Wear the [Fire Ward Necklace](/wiki/Fire-Ward-Necklace) to defend against fire damage.
 - Use [Ethereal Glass](/wiki/Ethereal-Glass) and it's [tinted](/wiki/Tinted-Ethereal-Glass)
   equivalent to block mobs.
-- Add the [Player Peripheral](/wiki/Player Peripheral) to your [CC:Tweaked](https://tweaked.cc/)
+- Add the [Player Peripheral](/wiki/Player-Peripheral) to your [CC:Tweaked](https://tweaked.cc/)
   turtles so they can act like players.
 
 Also mine [Tungsten Ore](/wiki/Tungsten-Ore) to get [Tungsten Ingots](/wiki/Tungsten-Ingot) for use
