@@ -1,0 +1,3 @@
+The Digitizer is a block that works with CC:Tweaked to convert a stack of items into a UUID, for a fairly hefty amount of FE. The items can then be materialized from the UUID using a Digitizer for the same amount of FE. Items do not need to be digitized or materialized by the same block. Items can stay in their digitized state for five Minecraft days: a Minecraft day IRL is 20 minutes, so items will last for 1 hour and 40 minutes. Items that are digitized can be "refreshed" to reset their expiry at a small cost in FE.
+
+# Crafting
