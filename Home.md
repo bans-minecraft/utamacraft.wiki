@@ -7,6 +7,7 @@ Here are some useful links to get started:
 The following pages describe the features of this mod:
 
 - Run the [Insolator](/wiki/Insolator), a machine to duplicate plants.
+- Use the [Digitizer](/wiki/Digitizer) to convert items to and from a UUID.
 - Wear the [Fire Ward Necklace](/wiki/Fire-Ward-Necklace) to defend against fire damage.
 - Use [Ethereal Glass](/wiki/Ethereal-Glass) and it's [tinted](/wiki/Tinted-Ethereal-Glass)
   equivalent to block mobs.
