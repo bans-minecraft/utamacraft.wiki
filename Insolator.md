@@ -164,14 +164,14 @@ tell if the Insolator is processing.
 
 <img src="media/insolator-in-situ.png">
 
-[Light Bulb]: /wiki/Light-Bulb
-[Tungsten Ingot]: /wiki/Tungsten-Ingot
+[Light Bulb]: Light-Bulb
+[Tungsten Ingot]: Tungsten-Ingot
 [Copper Ingot]: https://minecraft.wiki/w/Copper_Ingot
-[PCB]: /wiki/PCB
+[PCB]: /PCB
 [Stone Slab]: https://minecraft.wiki/w/Stone_Slab
-[net.banutama.utamacraft.block.custom.InsolatorBlock]: https://git.blakerain.com/bans-minecraft/utamacraft/src/branch/main/src/main/java/net/banutama/utamacraft/block/custom/InsolatorBlock.java
-[net.banutama.utamacraft.block.entity.InsolatorBlockEntity]: https://git.blakerain.com/bans-minecraft/utamacraft/src/branch/main/src/main/java/net/banutama/utamacraft/block/entity/InsolatorBlockEntity.java
-[insolator.json]: https://git.blakerain.com/bans-minecraft/utamacraft/src/branch/main/src/main/resources/data/utamacraft/recipes/insolator.json
+[net.banutama.utamacraft.block.custom.InsolatorBlock]: https://github.com/bans-minecraft/utamacraft/src/branch/main/src/main/java/net/banutama/utamacraft/block/custom/InsolatorBlock.java
+[net.banutama.utamacraft.block.entity.InsolatorBlockEntity]: https://github.com/bans-minecraft/utamacraft/src/branch/main/src/main/java/net/banutama/utamacraft/block/entity/InsolatorBlockEntity.java
+[insolator.json]: https://github.com/bans-minecraft/utamacraft/src/branch/main/src/main/resources/data/utamacraft/recipes/insolator.json
 [minecraft:acacia_leaves]: https://minecraft.wiki/w/Leaves#Acacia
 [minecraft:acacia_sapling]: https://minecraft.wiki/w/Sapling#Acacia
 [minecraft:allium]: https://minecraft.wiki/w/allium
